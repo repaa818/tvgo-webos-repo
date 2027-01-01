@@ -302,7 +302,7 @@ def main() -> int:
 
     latest = {
         **package,
-        "fullDescriptionUrl": "../../full_description.html",
+        "fullDescriptionUrl": "../full_description.html",
     }
     write_json(LATEST_DIR / "latest.json", latest)
 
