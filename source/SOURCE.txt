@@ -1,0 +1,9 @@
+Project: https://github.com/markgyoni/tvgo-webos
+Release tag: v0.2.1
+Source archive: https://github.com/markgyoni/tvgo-webos/archive/refs/tags/v0.2.1.tar.gz
+SHA-256: fd047d86a4d7afc6097f1543132838f4b1f64f501e83a8cd85cdb2f0831c0037
+License: GPL-3.0-or-later
+
+The file tvgo-webos-source.tar.gz is an unmodified copy of the source archive for
+v0.2.1, included to satisfy the GPL's corresponding source requirement for the
+IPK hosted in this repository.

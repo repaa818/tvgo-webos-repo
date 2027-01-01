@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TVGO-webOS — webOS Homebrew Repository</title>
+  <link rel="icon" href="icons/dev.markgyoni.tvgo.png">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #131217;
+      --card: #1d1b23;
+      --fg: #f4f1f8;
+      --muted: #b5aec4;
+      --accent: #e20074;
+      --border: #342f40;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      line-height: 1.55;
+    }
+    main { max-width: 820px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header { display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem; }
+    header img { width: 72px; height: 72px; border-radius: 18px; }
+    h1 { margin: 0; font-size: 1.8rem; }
+    header p { margin: .2rem 0 0; color: var(--muted); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 1.25rem 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 { margin-top: 0; font-size: 1.15rem; }
+    .url {
+      display: flex;
+      gap: .5rem;
+      flex-wrap: wrap;
+      margin: .75rem 0;
+    }
+    code {
+      background: #0d0c11;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: .45rem .6rem;
+      overflow-wrap: anywhere;
+      font-size: .92rem;
+    }
+    .url code { flex: 1 1 300px; }
+    button, .button {
+      display: inline-block;
+      border: 0;
+      border-radius: 10px;
+      padding: .6rem .95rem;
+      background: var(--accent);
+      color: #fff;
+      font: inherit;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+    }
+    button.secondary { background: #3a3447; color: var(--fg); }
+    .muted { color: var(--muted); }
+    ol, ul { padding-left: 1.3rem; }
+    .meta { font-size: .9rem; overflow-wrap: anywhere; }
+    .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: .75rem; margin-top: 1rem; }
+    .shots img { width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+    footer { color: var(--muted); font-size: .88rem; margin-top: 2rem; }
+    a { color: #ff7ab8; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icons/dev.markgyoni.tvgo.png" alt="TVGO-webOS icon">
+    <div>
+      <h1>TVGO-webOS</h1>
+      <p>Unofficial Homebrew Channel repository for <a href="https://github.com/markgyoni/tvgo-webos">markgyoni/tvgo-webos</a></p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Add to Homebrew Channel</h2>
+    <p>Install <a href="https://github.com/webosbrew/webos-homebrew-channel">Homebrew Channel</a> on your TV, then open <strong>Settings → Repositories → Add repository</strong> and enter:</p>
+    <div class="url">
+      <code id="repo-url">https://repaa818.github.io/tvgo-webos-repo/api/apps.json</code>
+      <button type="button" onclick="copyText(document.getElementById('repo-url').textContent, this)">Copy</button>
+    </div>
+    <p class="muted">In the Homebrew Channel's Settings panel, scroll to <em>Repositories</em>, tap <em>Add repository</em>, paste this URL, and confirm. TVGO-webOS then appears in the app list and can be installed and updated from there.</p>
+  </section>
+
+  <section>
+    <h2>Direct download</h2>
+    <p id="summary">Loading latest package information…</p>
+    <p id="download-row" style="display:none">
+      <a id="download-link" class="button" href="ipks/">Download IPK</a>
+    </p>
+    <p class="meta muted" id="hash-row" style="display:none">SHA-256: <code id="hash"></code></p>
+    <p class="muted">Requires webOS 6 or newer. You can also install the IPK with <a href="https://github.com/webosbrew/dev-manager-desktop">webOS Dev Manager</a> or <code>ares-install</code>.</p>
+  </section>
+
+  <section>
+    <h2>About the app</h2>
+    <p>Watch Magyar Telekom TV GO on your LG TV, with your own subscription.</p>
+    <ul>
+      <li>Live TV in up to 1080p, and the last 7 days to watch again</li>
+      <li>Programme guide, search, reminders and followed series</li>
+      <li>Favourites, subtitles, preferred languages, parental lock and sleep timer</li>
+      <li>Your own look: dark, black or light, in any colour</li>
+      <li>Hungarian and English</li>
+    </ul>
+    <p class="muted">This is an unofficial app, not made by Magyar Telekom. It plays channels with the TV's own copy protection and records nothing.</p>
+    <div class="shots">
+      <img src="screenshots/channels.jpg" alt="Channel list" loading="lazy">
+      <img src="screenshots/watching.jpg" alt="Watching a channel" loading="lazy">
+      <img src="screenshots/guide.jpg" alt="Programme guide" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2>Source and license</h2>
+    <p>TVGO-webOS is free software by <a href="https://github.com/markgyoni/tvgo-webos">markgyoni</a>, licensed under <a href="LICENSE">GPL-3.0-or-later</a>. The matching upstream source archive for the hosted IPK is available in <a href="source/">source/</a>.</p>
+    <p class="muted">This repository only mirrors upstream releases for Homebrew Channel. All trademarks and content belong to their respective owners.</p>
+  </section>
+
+  <footer>
+    Repository files: <a href="api/apps.json">api/apps.json</a> · <a href="manifests/dev.markgyoni.tvgo/">manifests</a> · <a href="ipks/">ipks</a> · <a href="SHA256SUMS.txt">SHA256SUMS.txt</a> · <a href="https://github.com/repaa818/tvgo-webos-repo">GitHub</a>
+  </footer>
+</main>
+<script>
+  function copyText(text, button) {
+    const done = () => {
+      const old = button.textContent;
+      button.textContent = 'Copied!';
+      setTimeout(() => { button.textContent = old; }, 1400);
+    };
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+    } else {
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done) {
+    const area = document.createElement('textarea');
+    area.value = text;
+    document.body.appendChild(area);
+    area.select();
+    try { document.execCommand('copy'); done(); } catch (_) {}
+    area.remove();
+  }
+
+  fetch('api/apps.json')
+    .then((res) => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+    .then((data) => {
+      const pkg = data.packages && data.packages[0];
+      if (!pkg || !pkg.manifest) throw new Error('No package found');
+      const m = pkg.manifest;
+      document.getElementById('summary').textContent =
+        pkg.title + ' ' + m.version + ' — ' + (m.ipkSize ? (m.ipkSize / 1024).toFixed(0) + ' KB' : 'IPK');
+      const link = document.getElementById('download-link');
+      link.href = m.ipkUrl;
+      link.textContent = 'Download ' + pkg.title + ' ' + m.version + ' (.ipk)';
+      document.getElementById('download-row').style.display = '';
+      document.getElementById('hash').textContent = m.ipkHash.sha256;
+      document.getElementById('hash-row').style.display = '';
+    })
+    .catch((err) => {
+      document.getElementById('summary').textContent = 'Could not load package metadata (' + err.message + '). See api/apps.json.';
+    });
+</script>
+</body>
+</html>

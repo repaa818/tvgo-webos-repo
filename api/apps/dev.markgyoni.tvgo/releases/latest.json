@@ -1,0 +1,28 @@
+{
+  "id": "dev.markgyoni.tvgo",
+  "title": "TVGO-WebOS",
+  "iconUri": "https://repaa818.github.io/tvgo-webos-repo/icons/dev.markgyoni.tvgo.png",
+  "manifestUrl": "https://repaa818.github.io/tvgo-webos-repo/manifests/dev.markgyoni.tvgo/0.2.1.json",
+  "manifest": {
+    "id": "dev.markgyoni.tvgo",
+    "version": "0.2.1",
+    "type": "web",
+    "title": "TVGO-WebOS",
+    "appDescription": "Watch Magyar Telekom TV GO on your LG TV, with your own subscription.",
+    "iconUri": "https://repaa818.github.io/tvgo-webos-repo/icons/dev.markgyoni.tvgo.png",
+    "sourceUrl": "https://github.com/markgyoni/tvgo-webos",
+    "rootRequired": false,
+    "ipkUrl": "https://repaa818.github.io/tvgo-webos-repo/ipks/dev.markgyoni.tvgo_0.2.1_all.ipk",
+    "ipkHash": {
+      "sha256": "a0509fd9096be0236e3f0a852af1e126dc20120880f9eedeb58b4971b5ae1545"
+    },
+    "ipkSize": 319746
+  },
+  "pool": "main",
+  "category": "streaming",
+  "requirements": {
+    "webosRelease": ">=6.0"
+  },
+  "shortDescription": "Watch Magyar Telekom TV GO on your LG TV, with your own subscription.",
+  "fullDescriptionUrl": "../../full_description.html"
+}

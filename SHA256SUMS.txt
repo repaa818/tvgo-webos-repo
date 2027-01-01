@@ -1,0 +1,2 @@
+a0509fd9096be0236e3f0a852af1e126dc20120880f9eedeb58b4971b5ae1545  ipks/dev.markgyoni.tvgo_0.2.1_all.ipk
+fd047d86a4d7afc6097f1543132838f4b1f64f501e83a8cd85cdb2f0831c0037  source/tvgo-webos-source.tar.gz
